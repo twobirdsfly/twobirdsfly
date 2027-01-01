@@ -7,6 +7,8 @@
 一名居住在新加坡的开发者，热衷于捣鼓有趣的小玩意，把突发奇想变成真实可用的项目。  
 *A Singapore-based developer who loves tinkering with tech and turning random ideas into real, usable projects.*
 
+📧 **联系与合作 · Contact & Partnerships**　[twobirdsfly2026@outlook.com](mailto:twobirdsfly2026@outlook.com)
+
 #### 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-8CA9C5?style=flat-square&logo=python&logoColor=white)
