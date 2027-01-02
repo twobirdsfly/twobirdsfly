@@ -1,0 +1,18 @@
+<svg width="320" height="170" viewBox="0 0 320 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
+  <style>
+    .title { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .lang { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .pct { font: 500 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <defs>
+    <clipPath id="bar-clip-light">
+      <rect x="20" y="48" width="280" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="319" height="169" rx="10" fill="none" stroke="#CBD5E1" stroke-opacity="0.35"/>
+  <text x="20" y="28" class="title" fill="#8CA9C5">Most Used Languages</text>
+  <g clip-path="url(#bar-clip-light)">
+    <rect x="20.00" y="48" width="111.10" height="10" fill="#8CA9C5"/><rect x="130.60" y="48" width="48.70" height="10" fill="#9B91B9"/><rect x="178.80" y="48" width="48.43" height="10" fill="#A3B18A"/><rect x="226.73" y="48" width="30.69" height="10" fill="#B5A18B"/><rect x="256.92" y="48" width="23.15" height="10" fill="#6384A6"/><rect x="279.57" y="48" width="20.93" height="10" fill="#94A3B8"/>
+  </g>
+  <g transform="translate(20, 84)"><circle cx="4" cy="-4" r="4.5" fill="#8CA9C5"/><text x="14" y="0" class="lang" fill="#475569">Python</text><text x="132" y="0" class="pct" fill="#64748B" text-anchor="end">39.5%</text></g><g transform="translate(168, 84)"><circle cx="4" cy="-4" r="4.5" fill="#9B91B9"/><text x="14" y="0" class="lang" fill="#475569">JavaScript</text><text x="132" y="0" class="pct" fill="#64748B" text-anchor="end">17.2%</text></g><g transform="translate(20, 112)"><circle cx="4" cy="-4" r="4.5" fill="#A3B18A"/><text x="14" y="0" class="lang" fill="#475569">TypeScript</text><text x="132" y="0" class="pct" fill="#64748B" text-anchor="end">17.1%</text></g><g transform="translate(168, 112)"><circle cx="4" cy="-4" r="4.5" fill="#B5A18B"/><text x="14" y="0" class="lang" fill="#475569">Rust</text><text x="132" y="0" class="pct" fill="#64748B" text-anchor="end">10.8%</text></g><g transform="translate(20, 140)"><circle cx="4" cy="-4" r="4.5" fill="#6384A6"/><text x="14" y="0" class="lang" fill="#475569">Kotlin</text><text x="132" y="0" class="pct" fill="#64748B" text-anchor="end">8.1%</text></g><g transform="translate(168, 140)"><circle cx="4" cy="-4" r="4.5" fill="#94A3B8"/><text x="14" y="0" class="lang" fill="#475569">C#</text><text x="132" y="0" class="pct" fill="#64748B" text-anchor="end">7.3%</text></g>
+</svg>
